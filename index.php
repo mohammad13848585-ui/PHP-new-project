@@ -79,9 +79,10 @@ $categories = [
     <?php foreach ($news as $item): ?>
 
         <div>
-
             <h2>
-                <?php echo htmlspecialchars($item['title'] ?? ''); ?>
+                <a href="news.php?id=<?php echo (int)$item['id']; ?>">
+                    <?php echo htmlspecialchars($item['title'] ?? ''); ?>
+                </a>
             </h2>
 
             <p>
